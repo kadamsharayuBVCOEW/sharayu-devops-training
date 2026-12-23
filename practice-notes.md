@@ -2,7 +2,4 @@
 
 Practicing branches, commits, pull requests, and merge conflicts.
 
-Conflict practice: version A.
-
-Conflict practice: version A.
-
+Conflict practice: versions A and B were compared and resolved.
